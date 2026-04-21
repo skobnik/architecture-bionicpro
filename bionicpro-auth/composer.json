@@ -1,0 +1,9 @@
+{
+  "require": {
+    "predis/predis": "^2.2",
+    "guzzlehttp/guzzle": "^7.8"
+  },
+  "autoload": {
+    "psr-4": { "BionicPRO\\": "src/" }
+  }
+}
